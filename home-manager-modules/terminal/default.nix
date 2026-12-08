@@ -11,6 +11,7 @@
     ./programs/git
     ./programs/lazygit
     ./programs/nixvim
+    ./programs/pi-coding-agent
     ./programs/tmux
     ./programs/yazi
     ./scripts
@@ -39,7 +40,6 @@
       imagemagick
       meld
       p7zip
-      pi-coding-agent
       poppler
       sops
       tig

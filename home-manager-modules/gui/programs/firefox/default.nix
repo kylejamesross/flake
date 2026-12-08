@@ -3,10 +3,7 @@
   pkgs,
   ...
 }: {
-  stylix.targets.firefox = {
-    profileNames = ["kyle"];
-    firefoxGnomeTheme.enable = true;
-  };
+  stylix.targets.firefox.enable = false;
   programs = {
     firefox = {
       enable = true;
@@ -197,6 +194,13 @@
           "browser.startup.homepage_override.mstone" = "ignore";
           "browser.aboutwelcome.enabled" = false;
           "browser.profiles.enabled" = true;
+          "extensions.activeThemeID" = "default-theme@mozilla.org";
+          "browser.theme.native-theme" = true;
+          "browser.theme.toolbar-theme" = 0; # 0 = dark, 1 = light, 2 = system
+          "browser.theme.content-theme" = 0;
+          "font.name.monospace.x-western" = "JetBrainsMono Nerd Font Mono";
+          "font.name.sans-serif.x-western" = "DejaVu Sans";
+          "font.name.serif.x-western" = "DejaVu Serif";
           # theme adjustments
           "toolkit.legacyUserProfileCustomizations.stylesheets" = true;
           "browser.compactmode.show" = true;
