@@ -36,7 +36,7 @@
         hyprdim
         hyprpaper
         krita
-        libreoffice-still
+        libreoffice-stable
         lorien
         lf
         pamixer
