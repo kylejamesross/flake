@@ -24,9 +24,10 @@
 
   xdg.portal = {
     enable = true;
-    wlr.enable = true;
-    configPackages = [
-      pkgs.xdg-desktop-portal-wlr
+    config.hyprland.default = ["hyprland" "gtk"];
+    extraPortals = with pkgs; [
+      xdg-desktop-portal-hyprland
+      xdg-desktop-portal-gtk
     ];
   };
 
