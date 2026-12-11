@@ -1,7 +1,7 @@
 {inputs, ...}: let
   system = "x86_64-linux";
   user = "kyle";
-  theme = "cerulean-signal-dark";
+  theme = "oxocarbon-dark";
   pkgs = import inputs.nixpkgs {
     inherit system;
     config.allowUnfree = true;

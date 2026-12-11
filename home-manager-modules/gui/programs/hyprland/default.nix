@@ -316,13 +316,12 @@ in {
       };
 
       extraConfig = ''
-        -- Present games directly as Wayland clients instead of through
-        -- XWayland. Per-game override: PROTON_ENABLE_WAYLAND=0 %command%
         hl.env("PROTON_ENABLE_WAYLAND", "1")
 
         hl.on("hyprland.start", function()
           hl.exec_cmd("wallpaper-randomizer")
           hl.exec_cmd("hyprdim")
+          hl.exec_cmd("${pkgs.xrandr}/bin/xrandr --output HDMI-A-1 --primary")
         end)
       '';
     };

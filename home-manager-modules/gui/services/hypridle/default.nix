@@ -11,7 +11,9 @@
         general = {
           lock_cmd = "pidof hyprlock || hyprlock";
           before_sleep_cmd = "loginctl lock-session";
-          # after_sleep_cmd = "sleep 1 && hyprctl dispatch dpms on";
+          after_sleep_cmd = lib.concatStringsSep " && " (["sleep 4"]
+            ++ lib.optionals osConfig.my.ags.enable ["systemctl --user restart ags.service"]
+            ++ ["hyprctl dispatch dpms on"]);
         };
 
         listener = [

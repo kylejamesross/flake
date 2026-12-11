@@ -1,7 +1,7 @@
 {inputs, ...}: {
   flake.nixosConfigurations = let
     user = "kyle";
-    theme = "cerulean-signal-dark";
+    theme = "oxocarbon-dark";
     system = "x86_64-linux";
     unstable = import inputs.nixpkgs-unstable {
       inherit system;

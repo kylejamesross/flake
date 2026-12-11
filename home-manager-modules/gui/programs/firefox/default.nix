@@ -3,7 +3,10 @@
   pkgs,
   ...
 }: {
-  stylix.targets.firefox.enable = false;
+  stylix.targets.firefox = {
+    profileNames = ["kyle"];
+    firefoxGnomeTheme.enable = true;
+  };
   programs = {
     firefox = {
       enable = true;
