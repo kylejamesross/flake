@@ -5,7 +5,6 @@
 }: {
   stylix.targets.firefox = {
     profileNames = ["kyle"];
-    firefoxGnomeTheme.enable = true;
   };
   programs = {
     firefox = {
